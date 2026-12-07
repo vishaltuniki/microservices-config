@@ -2,7 +2,7 @@ build:
   version: "2.0"
 
 cards:
-  message: "Welcome to Cards app from Production APIs"
+  message: "Welcome to Cards app from WEBHOOK APIs"
   contactDetails:
     name: "Cards Product Owner"
     email: "cardsPO@gmail.com"
